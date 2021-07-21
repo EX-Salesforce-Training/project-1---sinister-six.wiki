@@ -122,5 +122,3 @@ _Whenever someone pays for something, it creates a Transaction. There are probab
 - Amount paid (Currency)
 - Date paid (Date)
 - Notes (Text area)
-
-# Dungeoneers (coming soon)
