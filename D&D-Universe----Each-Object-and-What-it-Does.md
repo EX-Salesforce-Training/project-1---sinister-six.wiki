@@ -36,7 +36,7 @@ _When in a campaign, a Player creates a Character to represent themselves. These
 
 
 ## Dungeoneer
-_The employees of D&DU. They come in many forms; to see a list of Dungeoneer types, see the "Dungeoneers" section below._
+_The employees of D&DU. They come in many different types._
 - Employee ID (number) [record, auto-generated]
 - First name (text) [required]
 - Last name (text) [required]
