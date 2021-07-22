@@ -115,7 +115,7 @@ _A session is a single instance of the Dungeon Master meeting with Players and f
 - Session Number (Number)
    - **This is different than Session ID.** While Session ID automatically counts every Session in the database, Session Number is manually inputted, and only counts Sessions for a given Campaign.
 
-Transactions
+## Transactions
 _Whenever someone pays for something, it creates a Transaction. There are probably better ways to keep track of this using SalesCloud, but for now we can leave this object here._
 - Transaction ID (number) [record, auto-generated]
 - Payment Method (lookup from Payment Info) [required]
