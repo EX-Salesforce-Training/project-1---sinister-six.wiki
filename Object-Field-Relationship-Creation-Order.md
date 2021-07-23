@@ -9,7 +9,11 @@
 
 ## Payment info
 - Payment info ID (record autogen, payment- {0000})
-- Credit card type (picklist) [Visa, Mastercard, Amex, Discover]
+- Credit card type (picklist) 
+--Visa
+--Mastercard
+--Amex
+--Discover
 - Credit card number (number)
 - Expiration month (MM, Number)
 - Expiration year (YYYY, number)
