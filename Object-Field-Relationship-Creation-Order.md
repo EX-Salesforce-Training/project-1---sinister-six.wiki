@@ -4,8 +4,6 @@
 - Amount Paid (currency)
 - Date Paid (Date)
 - Notes (text area)
-- Expiration year (YYYY, Number)
-- CVV (Number)
 
 ## Payment info
 - Payment info ID (record autogen, payment- {0000})
@@ -28,11 +26,6 @@
 - General Notes (Text Area)
 - Dead? (Checkbox)
 
-## Player
-- Name (Record, text)
-- Username (text)
-- Email (Email, required)
-
 ## Party
 - Party Name (Record, text)
 
@@ -54,17 +47,12 @@
 - City (text)
 - State (picklist) resource: states.txt
 
-## Queue
-- Queue ID (Record, autogen, queue- {0000})
-- Closed? (Checkbox)
-
-## Dungeoneer
-- Employee ID (Record, Autogen, dungeoneer- {0000})
-- First Name (Text, Required)
+## User (standard object)
+- First Name (Text, Required) (enter "AAA-not you" in the formula feild when prompted)
 - Last Name (Text)
-- Username (Text, required)
-- Role (Picklist) [Dungeon Master, Dungeon Lord / Lady, Dungeon King / Queen, Guildmaster, Goldsmith, Tradesman, Black Mage, White Mage, High Mage, Emperor]
-- Programming languages (Multi- select picklist) [Python, C, C++, C# , Java, Javascript, Apex, HTML, Ruby]
+- Username (Text, required) (enter "AAA-not you" in the formula feild when prompted)
+- Email (Email)
+- Programming languages (Multi-select picklist) [Python, C, C++, C#, Java, Javascript, Apex, HTML, Ruby]
 
 ## Session
 - Session ID (Record, Autogen, session- {0000})
@@ -74,20 +62,14 @@
 # Relationships:
 ## Transactions
 - Payment Method Used -  Payment object
-- Used By -  Player object
+- Used By -  User object
 
 ## Payment Info
-- Used By -  Player Object
+- Used By -  User Object
 
 ## Character
-- Used By -  Player Object
+- Used By -  User Object
 - In Party -  Party Object
-
-
-## Player
-- Realm -  Realm Object
-- Queue -  Queue Object
-- Region -  Region Object
 
 ## Party
 - Realm -  Realm Object
@@ -97,22 +79,14 @@
 - Party -  Party Object
 - Region -  Region Object
 - Realm -  Realm Object
-- Dungeon Master -  Dungeoneer Object
+- Dungeon Master -  User Object
 
 ## Realm
-- DK in Charge -  Dungeoneer Object
+- DK in Charge -  User Object
 
 ## Region
-- DL in Charge -  Dungeoneer Object
+- DL in Charge -  User Object
 - In Realm -  Realm Object
-
-## Queue
-- Realm -  Realm Object
-- Region -  Region Object
-
-## Dungeoneer
-- Region -  Region Object
-- Realm -  Realm Object
 
 ## Session
 - Campaign -  Campaign Object (Master- Detail)
