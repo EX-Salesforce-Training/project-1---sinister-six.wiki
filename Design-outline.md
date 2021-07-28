@@ -96,24 +96,32 @@
 - testing coverage
 - declarative customization
 
-# sales & service cloud
-# assignment rules < 
-# auto-response rules < when player signs up send email?
-# escalation rules < when player signs up beg for money?
+ sales & service cloud
 
-# campaigns < 
-# products < 
-# pricebooks < online is cheapest option, regions have diff prices
+ assignment rules < 
 
-# actionable reports and dashboards
+ auto-response rules < when player signs up send email?
 
-# custom style - uniform accross platform
-# css
-# slds
+ escalation rules < when player signs up beg for money?
 
-# clone branch of repo for demo
-# push customization to fresh org
+ campaigns < 
 
-# each member showcase their feature set
+ products < 
+
+ pricebooks < online is cheapest option, regions have diff prices
+
+ actionable reports and dashboards
+
+ custom style - uniform accross platform
+
+ css
+
+ slds
+
+ clone branch of repo for demo
+
+ push customization to fresh org
+
+ each member showcase their feature set
 
 
